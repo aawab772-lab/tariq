@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطعم ومشويات حجي طارق</title>
+    <link rel="stylesheet" href="pr1.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>مطعم ومشويات حجي طارق</h1>
+        <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#about">عن المطعم</a></li>
+            <li><a href="#menu">القائمة</a></li>
+            <li><a href="#contact">تواصل</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="overlay">
+        <h2>أشهى المشويات العراقية الأصيلة</h2>
+        <p>نكهة لا تُنسى منذ سنوات في قلب تكريت القديمة</p>
+
+        <div class="buttons">
+            <a href="tel:07701705518" class="btn">
+                <i class="fa-solid fa-phone"></i>
+                اتصل الآن
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>من نحن</h2>
+
+    <p>
+        مطعم ومشويات حجي طارق من أشهر مطاعم المشويات في مدينة تكريت،
+        يقدم الكباب العراقي والتكة والمشويات الطازجة بأعلى جودة
+        وبأسلوب ضيافة عراقي أصيل.
+    </p>
+</section>
+
+<section id="menu">
+    <h2>قائمة الطعام</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>كباب عراقي</h3>
+            <p>لحم طازج مشوي على الفحم</p>
+        </div>
+
+        <div class="card">
+            <h3>تكة لحم</h3>
+            <p>قطع لحم متبلة ومشوية</p>
+        </div>
+
+        <div class="card">
+            <h3>دجاج مشوي</h3>
+            <p>دجاج متبل بوصفة خاصة</p>
+        </div>
+
+        <div class="card">
+            <h3>عرائس</h3>
+            <p>خبز محشو باللحم المشوي</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="hours">
+    <h2>ساعات العمل</h2>
+
+    <div class="schedule">
+        <p>السبت - الأحد - الاثنين : 11:30 مساءً</p>
+        <p>الثلاثاء - الجمعة : 10:30 مساءً</p>
+        <p>الافتتاح يومياً : 7:30 صباحاً</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>تواصل معنا</h2>
+
+    <p>
+        <i class="fa-solid fa-phone"></i>
+        0770 170 5518
+    </p>
+
+    <p>
+        <i class="fa-solid fa-location-dot"></i>
+        تكريت القديمة - صلاح الدين - العراق
+    </p>
+
+    <button onclick="showMessage()">
+        احجز الآن
+    </button>
+</section>
+
+<footer>
+    <p>
+        © 2025 مطعم ومشويات حجي طارق - جميع الحقوق محفوظة
+    </p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("شكراً لاختياركم مطعم ومشويات حجي طارق، يرجى الاتصال للحجز.");
+}
+
+window.addEventListener("scroll", () => {
+
+    const cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+
+        const position = card.getBoundingClientRect().top;
+
+        if(position < window.innerHeight - 100){
+            card.style.opacity = "1";
+            card.style.transform = "translateY(0)";
+        }
+
+    });
+
+});
+</script>
+
+</body>
+</html>
